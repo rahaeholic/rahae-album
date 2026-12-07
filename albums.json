@@ -6,8 +6,8 @@
       "id": "100-days",
       "title": "100일",
       "path": "albums/100-days/",
-      "cover": "albums/100-days/photos/view/011.webp",
-      "width": 1440,
+      "cover": "albums/100-days/photos/cover.webp",
+      "width": 1080,
       "height": 1440,
       "alt": "레이스 보닛을 쓰고 백일상에 앉은 라해"
     },
